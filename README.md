@@ -1,1 +1,1 @@
-# airrace
+# AI Race
